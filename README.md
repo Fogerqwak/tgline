@@ -1,5 +1,9 @@
 # tgline
 
+![demo](assets/demo.gif)
+
+<sub>Illustrative demo with sample data.</sub>
+
 **Let your AI agent read your Telegram.** A small CLI on your real account (not a bot) that
 Claude Code, Codex, Cursor or a plain shell script can call to answer
 *"what did I miss?"*, *"what did Anna say about the contract?"*, *"find that invoice from last week"*.
